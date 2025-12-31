@@ -1,0 +1,7 @@
+pyopencl
+numpy
+opencv-python
+matplotlib
+toml
+pyyaml
+scipy

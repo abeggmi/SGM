@@ -1,0 +1,6 @@
+[submodule "HighConfPoints"]
+	path = HighConfPoints
+	url = https://github.zhaw.ch/BREL-IOS/HighConfPoints.git
+[submodule "SpecularHighlightDetection"]
+	path = SpecularHighlightDetection
+	url = https://github.zhaw.ch/BREL-IOS/SpecularHighlightDetection.git
